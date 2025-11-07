@@ -16,10 +16,6 @@ Before you jump in, make sure you’ve got these ready:
 
 Clone this repo (or grab the files however you like):
 
-```bash
-git clone git clone git@bitbucket.org:ukumarappendd/aggregationlayer.git
-cd AggregationLayer
-```
 
 Install dependencies:
 
@@ -84,4 +80,5 @@ Hit `npm run dev`, open your browser, and enjoy the magic. ✨
 Happy coding, and may your server never crash! 😎
 
 ## Sample URL of the service
+
 http://localhost:5000/api/location/getLatLong
